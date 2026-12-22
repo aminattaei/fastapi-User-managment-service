@@ -12,7 +12,11 @@ class Settings(BaseSettings):
     AUTH_COOKIE_SECURE: bool = True
     AUTH_COOKIE_SAMESITE: str = "none"
 
-    model_config = SettingsConfigDict(env_file=".env")
+
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+    )
 
 
 # Instantiate settings (values are loaded from env variables automatically)
