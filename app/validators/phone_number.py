@@ -3,7 +3,7 @@ import re
 from sqlalchemy.orm import Mapped, mapped_column, validates
 from sqlalchemy import String
 
-from messages.accounts import Messages
+from app.messages.accounts import Messages
 
 
 class PhoneNumberMixin:

@@ -1,5 +1,15 @@
-from imports import *
+from app.core.database import Base
 
+from sqlalchemy.orm import Mapped,mapped_column
+from sqlalchemy import String,func
+from sqlalchemy import Enum
+
+
+from app.validators.email import EmailMixin
+from app.validators.phone_number import PhoneNumberMixin
+
+from datetime import datetime
+from app.shared import UserStatus
 
 
 class UserModel(Base,EmailMixin,PhoneNumberMixin):

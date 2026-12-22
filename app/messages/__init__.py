@@ -1,1 +1,1 @@
-from accounts import *
+from app.messages.accounts import *

@@ -1,17 +1,20 @@
 from fastapi import FastAPI
 
-from core.database import Base,engine
+from app.core.database import Base,engine
 
 from contextlib import asynccontextmanager
 
 # @asynccontextmanager
 # async def lifespan(app: FastAPI):
-#     # Startup logic
+#     print("Application started")
+#     Base.metadata.create_all(engine)
 #     yield
-#     # Shutdown logic
+#     print("Application shutdown")
+
     
 
-app = FastAPI(lifespan=lifespan)
+# app = FastAPI(lifespan=lifespan)
+app = FastAPI()
 
 app = FastAPI()
 

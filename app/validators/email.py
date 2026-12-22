@@ -2,7 +2,7 @@ import re
 from sqlalchemy.orm import Mapped, mapped_column, validates
 from sqlalchemy import String
 
-from messages import Messages
+from app.messages import Messages
 
 
 class EmailMixin:
