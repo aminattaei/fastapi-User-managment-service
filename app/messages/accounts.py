@@ -5,6 +5,9 @@ class Messages:
 
     user_already_exists = "An account with this email already exists."
     email_missing = "Email address is required."
+    email_is_invalid = "Invalid email address"
+    phonenumber_missing = "Phone number is required."
+    phonenumber_not_match_with_pattern = "Invalid Iranian phone number. Expected format: 09123456789"
     password_missing = "Password is required."
     user_not_found = "No user found with the provided details."
     invalid_credentials = "Invalid email or password."

@@ -10,12 +10,15 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /usr/src/app
 
+# Copy dependency files
 COPY pyproject.toml uv.lock ./
 
-RUN uv sync --no-install-project --no-dev
+# Install production dependencies
+RUN uv sync --locked --no-install-project --no-dev
 
+# Copy application source code
 COPY . .
 
 EXPOSE 8000
 
-CMD ["uv", "run", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uv", "run", "--no-sync", "fastapi", "dev", "app/main.py", "--host", "0.0.0.0", "--port", "8000"]
