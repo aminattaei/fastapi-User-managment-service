@@ -26,5 +26,14 @@ class UserModel(Base,EmailMixin,PhoneNumberMixin):
             index=True
         )
 
-    created_date: Mapped[datetime] = mapped_column(default=func.now(),index=True)
-    updated_date: Mapped[datetime] = mapped_column(default=func.now(),onupdate=func.now())
+    created_date: Mapped[datetime] = mapped_column(
+    server_default=func.now(),
+    nullable=False,
+    index=True
+    )
+
+    updated_date: Mapped[datetime] = mapped_column(
+        server_default=func.now(),
+        onupdate=func.now(),
+        nullable=False
+    )

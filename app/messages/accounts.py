@@ -3,7 +3,8 @@ class Messages:
     logged_in_successfully = "You have logged in successfully."
     logged_out_successfully = "You have been logged out successfully."
 
-    user_already_exists = "An account with this email already exists."
+    email_already_exists = "An account with this email already exists."
+    phonenumber_already_exists = "An account with this phonenumber already exists."
     email_missing = "Email address is required."
     email_is_invalid = "Invalid email address"
     phonenumber_missing = "Phone number is required."

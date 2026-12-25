@@ -28,7 +28,7 @@ services:
       dockerfile: ./dockerfiles/dev/Dockerfile
     container_name: backend
     volumes:
-      - ./app:/usr/src/core
+      - ./app:/usr/src/app/app
     ports:
       - "8000:8000"
     environment:

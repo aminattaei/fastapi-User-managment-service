@@ -1,23 +1,13 @@
 from fastapi import FastAPI
 
-from app.core.database import Base,engine
-
-from contextlib import asynccontextmanager
-
-# @asynccontextmanager
-# async def lifespan(app: FastAPI):
-#     print("Application started")
-#     Base.metadata.create_all(engine)
-#     yield
-#     print("Application shutdown")
-
-    
-
-# app = FastAPI(lifespan=lifespan)
+from app.api.v1.routes.users import router as users_router
 app = FastAPI()
 
-app = FastAPI()
-
-@app.get("/")
+@app.get("/health_check")
 def health_check():
     return {"details": "ok"}
+
+
+
+
+app.include_router(users_router)
