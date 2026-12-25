@@ -7,8 +7,7 @@ from datetime import datetime
 class UserBaseSchema(BaseModel):
     first_name: str | None = Field(default=None, max_length=50)
     last_name: str | None = Field(default=None, max_length=80)
-    phone_number: str | None = Field(
-        default=None,
+    phone_number: str = Field(
         min_length=11,
         max_length=11,
         pattern=r"^09[0-9]{9}$"
