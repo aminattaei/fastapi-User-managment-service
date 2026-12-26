@@ -10,4 +10,4 @@ def health_check():
 
 
 
-app.include_router(users_router)
+app.include_router(users_router,prefix="/api/v1")

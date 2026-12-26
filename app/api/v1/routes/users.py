@@ -18,7 +18,7 @@ router = APIRouter(prefix="/users",tags=["users"])
 # Create User
 @router.post(
     "/create/",
-    response_model=UserCreateSchema,
+    response_model=UserResponseSchema,
     status_code=status.HTTP_201_CREATED
 )
 def create_user(user: UserCreateSchema, db: Session = Depends(get_db)):
